@@ -1,0 +1,11 @@
+﻿version: '3.8'
+
+services:
+  triangle-calc:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: equilateral_triangle_app
+    
+    stdin_open: true
+    tty: true
